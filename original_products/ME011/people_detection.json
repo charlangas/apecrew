@@ -1,0 +1,18 @@
+{
+  "product_id": "ME011",
+  "images": {
+    "11_CN352_DM7627_d1.jpg": true,
+    "08_CN352_DM7627_d2.jpg": true,
+    "12_CN352_DM7627_d4.jpg": true,
+    "04_CN352_DM7627_m.jpg": true,
+    "05_CN352_DM7627_d3.jpg": false,
+    "02_CN352_DM7627_d5.jpg": true,
+    "06_CN352_DM7627_sw.jpg": false,
+    "10_CN346_DM9749_sw.jpg": false,
+    "03_CF223_DM0580_sw.jpg": false,
+    "01_CN343_DM9748_sw.jpg": false,
+    "07_CN352_DM7627.jpg": false,
+    "09_CN349_DM8965_sw.jpg": false,
+    "00_1996-semi-stretch.png": false
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "product_id": "MP123",
+  "images": {
+    "08_BE554_YD6338_sw.jpg": false,
+    "13_BE554_YD6338.jpg": false,
+    "05_BE554_BL7780_sw.jpg": false,
+    "11_BE554_WX4095_sw.jpg": false,
+    "03_BE554_YD6338_d4.jpg": true,
+    "06_BE554_YD6338_d1.jpg": true,
+    "02_BE554_YD6338_d7.jpg": false,
+    "00_BE554_YD6338_m.jpg": true,
+    "09_BE999_BL5713_sw.jpg": false,
+    "01_BE554_YD2459_sw.jpg": false,
+    "07_BE554_YD6338_v.jpg": true,
+    "04_BE554_WT0002_sw.jpg": false,
+    "10_BE554_YD6338_d2.jpg": true,
+    "12_BE554_YD6338_d3.jpg": true
+  }
+}

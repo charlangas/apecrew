@@ -1,0 +1,143 @@
+/* Product Detail Page Layout Fix */
+/* This CSS fixes the missing layout styles from external Next.js CSS files */
+
+/* Main two-column layout */
+.ProductDetailPage__columns___CnZ_y {
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Left column - Product Images */
+.ProductDetailPage__left___W7i6y {
+    flex: 1 1 60%;
+    max-width: 850px;
+}
+
+/* Right column - Product Info (Sticky) */
+.ProductDetailPage__right___PRY1d {
+    flex: 0 0 380px;
+    max-width: 380px;
+}
+
+/* Make right column sticky on desktop */
+.ProductDetailPage__is-sticky___VYula {
+    position: sticky;
+    top: 120px;
+    align-self: flex-start;
+}
+
+/* Product photos container */
+.ProductDetailPage__photos___my8Ig {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+/* Image grid/scroll layout */
+.ProductRevampedScroll__grid-container___1qR3K,
+.ProductRevampedScroll__grid-container___jDsFo,
+[class*="ProductRevampedScroll__grid-container"] {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+    width: 100%;
+}
+
+/* Individual image containers */
+.RevampedZoomImage__container___vCNGc,
+[class*="RevampedZoomImage__container"] {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 5 / 6;
+    overflow: hidden;
+}
+
+.RevampedZoomImage__container___vCNGc img,
+[class*="RevampedZoomImage__container"] img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Top Info (product details) layout */
+.TopInfo__content___pV2Lj {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.TopInfo__column___NiK3R {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Responsive layout for tablets */
+@media (max-width: 1024px) {
+    .ProductDetailPage__columns___CnZ_y {
+        gap: 30px;
+    }
+
+    .ProductDetailPage__left___W7i6y {
+        flex: 1 1 55%;
+    }
+
+    .ProductDetailPage__right___PRY1d {
+        flex: 0 0 350px;
+        max-width: 350px;
+    }
+}
+
+/* Responsive layout for mobile */
+@media (max-width: 768px) {
+    .ProductDetailPage__columns___CnZ_y {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .ProductDetailPage__left___W7i6y,
+    .ProductDetailPage__right___PRY1d {
+        flex: 1 1 auto;
+        max-width: 100%;
+    }
+
+    /* Disable sticky on mobile */
+    .ProductDetailPage__is-sticky___VYula {
+        position: relative;
+        top: auto;
+    }
+
+    /* Single column image grid on mobile */
+    .ProductRevampedScroll__grid-container___1qR3K,
+    .ProductRevampedScroll__grid-container___jDsFo,
+    [class*="ProductRevampedScroll__grid-container"] {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Ensure main product container has proper layout */
+.Layout__product___8SO2k {
+    width: 100%;
+    max-width: 100%;
+}
+
+.c-product__page,
+[class*="ProductDetailPage__product"] {
+    width: 100%;
+}
+
+/* Fix for any portrait mode images */
+.image-wrapper.portrait-mode {
+    width: 100%;
+    height: auto;
+}
+
+.image-wrapper.portrait-mode img {
+    width: 100%;
+    height: auto;
+    display: block;
+}

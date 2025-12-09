@@ -1,0 +1,40 @@
+Monkeyfy Log - 2025-12-07 08:47:34
+============================================================
+
+SKIPPED: Already exists aug2023_0801_w_flyout_img0.jpg
+SKIPPED: Already exists aug2023_0801_w_flyout_img1.jpg
+SKIPPED: Already exists aug2023_0801_w_flyout_img2.jpg
+SKIPPED: Already exists aug2023_0801_w_flyout_img3.jpg
+SKIPPED: Already exists aug2023_0801_w_flyout_img4.jpg
+SKIPPED: Already exists img2.jpg
+SKIPPED: Already exists 2025sep_0903_supercircle_tout_img0-new.jpg
+SKIPPED: Already exists 2025dec_1118_cc_flyout_img0.jpg
+SKIPPED: Already exists 2025dec_1203_m_flyout_img0.jpg
+SKIPPED: Already exists 2025dec_1203_m_flyout_img1.jpg
+SKIPPED: Already exists 2025dec_1203_new_flyout_img0-new.jpg
+SKIPPED: Already exists 2025dec_1203_new_flyout_img1-new.jpg
+SKIPPED: Already exists 2025dec_1203_w_flyout_img0.jpg
+SUCCESS: Monkeyfied 2025dec_1203_w_flyout_img1.jpg -> /Users/carlosochoa/Projects/jcrew-monkey-edition/processed/www.jcrew.com/brand_creative/2025/202512-Dec/flyout/2025dec_1203_w_flyout_img1.jpg
+SKIPPED: Already exists 0729_Aug_w_hp_newarrivals_desktop_1440x670_1_contrast.png
+SKIPPED: Already exists 2025nov_1014_owc_hp_desktop.jpg
+SKIPPED: Already exists 2025nov_1014_owc_hp_mobile.jpg
+SKIPPED: Already exists lockup_one_warm_coat.png
+SKIPPED: Already exists 1203_dec3_hp_influencer_hero_cutdown_mobile_376x530_v1_poster.jpg
+SKIPPED: Already exists 1203_dec3_influencerfeat_hero_cutdown_desktop_1440x690_v1_poster.jpg
+SKIPPED: Already exists 20251118_gg_banner_hp_desktop2.jpg
+SKIPPED: Already exists 20251118_gg_banner_hp_mobile2.jpg
+SKIPPED: Already exists 2025dec_1203_default_hp_img1-new.jpg
+SKIPPED: Already exists 2025dec_1203_default_hp_img4.jpg
+SKIPPED: Already exists 2025dec_1203_default_hp_img6.jpg
+SKIPPED: Already exists 2025dec_1203_w_hp_img1.jpg
+SKIPPED: Already exists 2025dec_1203_w_hp_img5.jpg
+SKIPPED: Already exists 2025dec_1203_w_hp_img6.jpg
+SKIPPED: Already exists jc-default.jpg
+
+============================================================
+FINAL SUMMARY
+============================================================
+Total images processed: 29
+Images monkeyfied: 17
+Images copied: 12
+Errors: 0
